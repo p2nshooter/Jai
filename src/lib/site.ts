@@ -11,7 +11,5 @@ export const SITE = {
   locale: 'en',
   heroLead: 'Money that',
   heroAccent: 'grows',
-  // 22 Nov 2026 (pemilik): „hapus seluruh kode adsense tumpuk dan meta tag nya … sisakan 3 adsense saja“: akun utama = ca-pub-5928074389292014 (adsense-stack.json di ulyah.com).
-  adClient: 'ca-pub-5928074389292014',
   analyticsEndpoint: 'https://api.ulyah.com/track',
 } as const;
